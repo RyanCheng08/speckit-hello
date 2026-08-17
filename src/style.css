@@ -1,0 +1,32 @@
+:root { color: #172033; background: #eef2f7; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.5; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+.app-shell { min-height: 100vh; padding: clamp(1rem, 5vw, 4rem) 1rem; }
+.todo-card { width: min(100%, 720px); margin: 0 auto; padding: clamp(1.25rem, 4vw, 3rem); background: #fff; border: 1px solid #dbe3ee; border-radius: 20px; box-shadow: 0 16px 45px rgb(31 48 78 / 10%); }
+.eyebrow { margin: 0 0 .35rem; color: #526b96; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1; }
+.subtitle { margin-bottom: 2rem; color: #5d6a80; }
+.todo-form label, h2 { font-weight: 700; }
+.todo-form label { display: block; margin-bottom: .5rem; }
+.input-row { display: flex; gap: .65rem; }
+input[type="text"] { min-width: 0; flex: 1; padding: .8rem .9rem; border: 1px solid #b9c5d7; border-radius: 10px; color: inherit; }
+input[type="text"]:focus, button:focus-visible, input[type="checkbox"]:focus-visible { outline: 3px solid #9fc4ff; outline-offset: 2px; }
+button { border: 0; border-radius: 10px; padding: .8rem 1rem; cursor: pointer; font-weight: 700; }
+.input-row button { background: #1f5fbf; color: #fff; white-space: nowrap; }
+.input-row button:hover { background: #184c99; }
+.form-message { min-height: 1.5rem; margin: .5rem 0 1.25rem; color: #b42318; font-size: .9rem; }
+.storage-message { margin: 0 0 1.25rem; padding: .75rem 1rem; border-radius: 10px; background: #fff4d6; color: #704f00; }
+.list-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-top: 1px solid #e5eaf1; padding-top: 1.4rem; }
+h2 { margin: 0 0 1rem; font-size: 1.1rem; }
+.todo-count { color: #68768d; font-size: .9rem; }
+.empty-state { padding: 1.25rem; border: 1px dashed #bac7d8; border-radius: 12px; color: #5d6a80; text-align: center; }
+.todo-list { display: grid; gap: .7rem; margin: 0; padding: 0; list-style: none; }
+.todo-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .8rem; padding: .85rem; border: 1px solid #dbe3ee; border-radius: 12px; }
+.todo-item input[type="checkbox"] { width: 1.15rem; height: 1.15rem; accent-color: #1f5fbf; }
+.todo-item label { overflow-wrap: anywhere; }
+.todo-item.is-completed label { color: #68768d; text-decoration: line-through; }
+.todo-item.is-completed label::after { content: " (completed)"; text-decoration: none; display: inline-block; color: #526b96; font-size: .8em; }
+.delete-button { padding: .5rem .7rem; background: #fff; color: #b42318; border: 1px solid #e7b4af; }
+.delete-button:hover { background: #fff1f0; }
+@media (max-width: 480px) { .input-row { flex-direction: column; } .input-row button { width: 100%; } .todo-item { grid-template-columns: auto minmax(0, 1fr); } .delete-button { grid-column: 2; justify-self: start; } }
